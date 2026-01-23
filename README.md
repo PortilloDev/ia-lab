@@ -7,4 +7,9 @@ uv --version
 
 ````
 
+## Reload server
+
+````
+uv run uvicorn app.main:app --reload
+````
 
